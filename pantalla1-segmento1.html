@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finanzas 360 · Segmento 1 · Registrar gasto</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="proto" aria-label="Prototipo: elige un segmento">
+  <span>Prototipo:</span>
+  <a href="pantalla1-segmento1.html" aria-current="page">Segmento 1</a>
+  <a href="pantalla2-segmento2.html">Segmento 2</a>
+  <a href="pantalla3-segmento3.html">Segmento 3</a>
+</div>
+<div class="app">
+  <header class="top">
+    <a href="pantalla2-segmento2.html" aria-label="Atrás, ir a Mi mes">←</a>
+    <h1>Nuevo gasto</h1>
+    <span class="tools"><button data-fs="mas" aria-label="Letra más grande">A+</button></span>
+  </header>
+  <main>
+    <section aria-label="Monto">
+      <div class="big monto" id="monto" aria-live="polite">S/ 38.50</div>
+      <div class="keys">
+        <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+        <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+        <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+        <button data-k=",">,</button><button data-k="0">0</button><button data-k="del" aria-label="Borrar">⌫</button>
+      </div>
+    </section>
+
+    <section class="ia" aria-label="Sugerencia de la IA">
+      <div class="row"><span>Categoría sugerida: <b>Comida</b> <span class="chip">✓ Necesario</span></span></div>
+      <div class="btns" style="margin-top:.5rem">
+        <button class="btn half" type="button">Cambiar categoría</button>
+      </div>
+      <details>
+        <summary>¿Por qué me lo dices?</summary>
+        <p style="margin:.3rem 0 0">Lo detecté en tus últimos 3 meses: este monto y este comercio siempre fueron Comida. Tú decides: puedes corregirla o apagar las sugerencias.</p>
+      </details>
+    </section>
+
+    <section>
+      <label class="row" style="min-height:44px"><span>Se repite cada mes</span><input type="checkbox" style="width:24px;height:24px"></label>
+      <button class="btn main lg" id="guardar" type="button">Guardar gasto</button>
+      <div class="toast" id="toast" role="status"><span>Gasto guardado</span><button id="deshacer" type="button">Deshacer</button></div>
+    </section>
+
+    <section id="resumen" aria-label="Resumen">
+      <h2>¿En qué se fue mi dinero?</h2>
+      <div class="card">
+        <div class="row"><span>Necesario</span><span class="monto">S/ 1,240</span></div>
+        <div class="barra" aria-hidden="true"><i style="width:72%"></i></div>
+        <div class="leyenda">72 % de lo gastado este mes</div>
+        <div class="row"><span>Evitable</span><span class="monto">S/ 480</span></div>
+        <div class="barra" aria-hidden="true"><i style="width:28%;background:var(--comp)"></i></div>
+        <div class="leyenda">28 % · podrías ahorrar hasta S/ 150</div>
+      </div>
+    </section>
+
+    <section id="metas" aria-label="Metas">
+      <h2>Mis metas</h2>
+      <div class="card">
+        <div class="row"><span>Viaje</span><span class="monto">60 %</span></div>
+        <div class="barra" aria-hidden="true"><i style="width:60%;background:var(--acc)"></i></div>
+        <div class="leyenda">Sugerencia: S/ 200 al mes. Tú puedes ajustarlo.</div>
+      </div>
+    </section>
+  </main>
+  <nav class="bar" aria-label="Principal">
+    <a href="pantalla2-segmento2.html"><span class="i">🏠</span>Inicio</a>
+    <a href="pantalla1-segmento1.html" aria-current="page"><span class="i">🧾</span>Movimientos</a>
+    <a href="pantalla2-segmento2.html#pagos"><span class="i">📅</span>Compromisos</a>
+    <a href="#metas"><span class="i">🎯</span>Metas</a>
+    <a href="pantalla3-segmento3.html"><span class="i">☰</span>Más</a>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body></html>

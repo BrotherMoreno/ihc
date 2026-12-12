@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finanzas 360 · Segmento 3 · Modo simple</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="proto" aria-label="Prototipo: elige un segmento">
+  <span>Prototipo:</span>
+  <a href="pantalla1-segmento1.html">Segmento 1</a>
+  <a href="pantalla2-segmento2.html">Segmento 2</a>
+  <a href="pantalla3-segmento3.html" aria-current="page">Segmento 3</a>
+</div>
+<div class="app simple">
+  <header class="top">
+    <h1>Modo simple</h1>
+    <span class="tools"><button data-fs="menos" aria-label="Letra normal">A−</button> <button data-fs="mas" aria-label="Letra más grande">A+</button></span>
+  </header>
+  <main>
+    <section id="leer" aria-label="Resumen">
+      <p class="frase">Tengo <span class="monto">S/ 650</span> libres</p>
+      <p style="margin:0 0 1rem">Ya separé <span class="monto">S/ 1,100</span> para mis pagos.</p>
+    </section>
+
+    <a class="btn main lg" href="pantalla2-segmento2.html#pagos">Ver mis pagos</a>
+    <a class="btn lg" href="pantalla1-segmento1.html">Anotar un gasto</a>
+    <button class="btn lg" type="button" data-ocultar aria-pressed="false">👁 Ocultar</button>
+
+    <section class="ia" aria-label="Asistente de voz">
+      <p style="margin:0 0 .6rem"><b>Asistente por voz.</b> Te explico cada palabra y te guío paso a paso. Siempre ves el texto.</p>
+      <button class="btn" id="voz" type="button">🔊 Leer en voz alta</button>
+      <details>
+        <summary>¿Qué significa “Comprometido”?</summary>
+        <p style="margin:.3rem 0 0">Es el dinero que ya tiene un destino: tus pagos y tus metas. No es dinero perdido.</p>
+      </details>
+    </section>
+
+    <section style="margin-top:1rem">
+      <button class="btn opcion" id="mover" type="button">Mover S/ 100 a mi meta</button>
+      <div class="confirma" id="confirma" role="alertdialog" aria-label="Confirmar">
+        <p style="margin:0 0 .8rem"><b>Vas a mover S/ 100 a tu meta de viaje.</b> Te quedarán S/ 550 libres. ¿Seguro?</p>
+        <div class="btns">
+          <button class="btn main half" type="button" data-conf="si">Sí, hacerlo</button>
+          <button class="btn half" type="button" data-conf="no">Cancelar</button>
+        </div>
+      </div>
+      <p id="res" role="status" style="font-weight:700;color:var(--sec)"></p>
+      <p class="priv">Solo leo los datos que tú permitas. Puedes quitar el permiso cuando quieras.</p>
+    </section>
+
+    <a class="btn" href="pantalla1-segmento1.html" style="margin-top:.6rem">Volver al modo completo</a>
+  </main>
+  <nav class="bar" aria-label="Principal">
+    <a href="pantalla2-segmento2.html#pagos"><span class="i">📅</span>Mis pagos</a>
+    <a href="pantalla1-segmento1.html"><span class="i">✍</span>Anotar</a>
+    <a href="pantalla3-segmento3.html" aria-current="page"><span class="i">❓</span>Ayuda</a>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body></html>

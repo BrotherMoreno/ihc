@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finanzas 360 · Segmento 2 · Mi mes</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="proto" aria-label="Prototipo: elige un segmento">
+  <span>Prototipo:</span>
+  <a href="pantalla1-segmento1.html">Segmento 1</a>
+  <a href="pantalla2-segmento2.html" aria-current="page">Segmento 2</a>
+  <a href="pantalla3-segmento3.html">Segmento 3</a>
+</div>
+<div class="app">
+  <header class="top">
+    <h1>Mi mes · Marzo</h1>
+    <span class="tools"><button data-ocultar aria-pressed="false">👁 Ocultar</button></span>
+  </header>
+  <main>
+    <section class="card dark" aria-label="Ingreso del mes">
+      <div class="row"><span>Ingresaste este mes</span><span class="monto">S/ 2,400</span></div>
+      <p style="margin:.3rem 0 0;font-size:.85rem">Tu presupuesto se calcula sobre lo que realmente ingresó.</p>
+    </section>
+
+    <section aria-label="Disponible y comprometido" style="margin-top:.8rem">
+      <div class="card" style="margin-bottom:.5rem">
+        <div class="row">
+          <span class="estado disp"><span class="ico">✓</span>Disponible</span>
+          <span class="monto" style="font-size:1.4rem">S/ 650</span>
+        </div>
+        <div class="leyenda" style="margin:.3rem 0 0">Lo que puedes gastar sin afectar tus pagos.</div>
+      </div>
+      <div class="card">
+        <div class="row">
+          <span class="estado comp"><span class="ico">🔒</span>Comprometido</span>
+          <span class="monto" style="font-size:1.4rem">S/ 1,100</span>
+        </div>
+        <div class="leyenda" style="margin:.3rem 0 0">Ya separado para alquiler, luz y metas.</div>
+      </div>
+    </section>
+
+    <section id="pagos" style="margin-top:1.1rem">
+      <h2>Próximos pagos</h2>
+      <div class="card">
+        <ul class="lista">
+          <li><span class="estado alerta"><span class="ico">⚠</span>Luz</span><span>en 3 días · <span class="monto">S/ 85</span></span></li>
+          <li><span>Alquiler</span><span>en 10 días · <span class="monto">S/ 800</span></span></li>
+          <li><span>Internet</span><span>en 14 días · <span class="monto">S/ 70</span></span></li>
+        </ul>
+        <div class="leyenda" style="margin-top:.5rem">Te aviso 7 días, 3 días y el mismo día antes de cada pago.</div>
+      </div>
+    </section>
+
+    <section aria-label="Simulador con IA">
+      <h2>¿Qué pasa si…?</h2>
+      <div class="ia">
+        <p style="margin:0 0 .5rem"><b>Tuve un imprevisto de S/ 300.</b> Elige cómo reorganizar y mira el efecto antes de confirmar:</p>
+        <div class="btns" style="flex-direction:column">
+          <button class="btn" type="button" aria-pressed="false" data-efecto="Tu meta de viaje se retrasa 1 mes. Todos los pagos siguen al día. Disponible: S/ 350.">Retrasar mi meta de viaje</button>
+          <button class="btn" type="button" aria-pressed="false" data-efecto="Reduces Evitable en S/ 150 y usas S/ 150 del colchón. Metas y pagos sin cambios. Disponible: S/ 500.">Recortar gastos evitables</button>
+        </div>
+        <p id="efecto" role="status" style="margin:.6rem 0 0;font-weight:700;color:var(--sec)">Elige una opción para ver el efecto.</p>
+        <details>
+          <summary>¿Por qué me lo dices?</summary>
+          <p style="margin:.3rem 0 0">Usé tu ingreso del mes, tus pagos ya programados y tus metas. Son opciones: nunca muevo tu dinero por mi cuenta.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <a class="btn" href="#">Hogar: Ana y yo ▸</a>
+      <a class="btn" href="pantalla3-segmento3.html" style="margin-top:.5rem;border-color:var(--acc);">Pasar al modo simple</a>
+    </section>
+  </main>
+  <nav class="bar" aria-label="Principal">
+    <a href="pantalla2-segmento2.html" aria-current="page"><span class="i">🏠</span>Inicio</a>
+    <a href="pantalla1-segmento1.html"><span class="i">🧾</span>Movimientos</a>
+    <a href="#pagos"><span class="i">📅</span>Compromisos</a>
+    <a href="pantalla1-segmento1.html#metas"><span class="i">🎯</span>Metas</a>
+    <a href="pantalla3-segmento3.html"><span class="i">☰</span>Más</a>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body></html>
